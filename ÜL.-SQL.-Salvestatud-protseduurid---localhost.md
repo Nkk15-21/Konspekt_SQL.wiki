@@ -38,9 +38,16 @@
 ***
 
 > ## _Удаление записей в таблице žanr по введенному id_
-> 
+> > ![image](https://github.com/user-attachments/assets/9769f837-e77a-4dab-8414-456bbdc257e3)
+
+
+
 
 ***
 
 > ## _Удаление таблицы по введенному имени (таблица не должна содержать вторичного ключа)_
 > ![image](https://github.com/user-attachments/assets/ae6a935c-9088-4736-a92b-f0a8ae323bc4)
+> > ### 1. Создание тестовой таблицы
+> > ![image](https://github.com/user-attachments/assets/0e66b2df-441f-4eb3-8076-01514347ff1d)
+> > ### 2. Удаление таблицы по введенному имени
+> > 
